@@ -63,7 +63,8 @@ main{flex:1}.page{animation:pg .45s ease both}
 .editor pre{padding:1.3rem;font:.86rem/1.7 'JetBrains Mono',monospace;color:var(--ac2);overflow-x:auto}
 /* cards */
 .project-card{display:flex;flex-direction:column}
-.project-card .btn,.project-card .link-arrow{margin-top:auto;align-self:flex-start}
+.project-card .card-actions{margin-top:auto;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.project-card .card-actions .link-arrow{margin-top:0}
 .project-card .ticks{margin-bottom:1rem}
 .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin:0 0 1.6rem}
 .filter-btn{padding:.45rem .95rem;border-radius:999px;border:1px solid var(--bd);background:transparent;color:var(--mu);font:500 .85rem/1.2 inherit;cursor:pointer;transition:.2s}

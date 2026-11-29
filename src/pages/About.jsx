@@ -4,7 +4,6 @@ import usePageMeta from '../components/usePageMeta';
 
 export default function About() {
   usePageMeta('About', 'About Ayush Singh - Junior Software Engineer specializing in Java Full Stack Development at Softpro India Computer Technologies.');
-  const journey = [...experience].reverse();
   return (
     <div className="container section">
       <h1 className="page-title">About <span className="grad">Me</span></h1>
@@ -13,7 +12,7 @@ export default function About() {
       <Reveal><h2 className="sec-title">My Professional Journey</h2></Reveal>
       <p className="muted">{profile.company}, {profile.companyLocation}</p>
       <ol className="journey-list">
-        {journey.map((e) => (
+        {experience.map((e) => (
           <Reveal key={e.role}><li><strong>{e.role}</strong><span className="muted"> — {e.period}</span></li></Reveal>
         ))}
       </ol>

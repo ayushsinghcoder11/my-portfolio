@@ -17,7 +17,7 @@ export default function Projects() {
     <div className="container section">
       <h1 className="page-title">My <span className="grad">Projects</span></h1>
       <p className="muted lead">Applications I have built or contributed to.</p>
-      <div className="grid g3">
+      <div className="grid g2">
         {projects.map((p) => <Reveal key={p.id}><ProjectCard project={p} onOpen={setActive} /></Reveal>)}
       </div>
       {active && (

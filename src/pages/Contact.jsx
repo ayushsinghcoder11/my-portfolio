@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, Phone, MapPin, Github, Linkedin, Send } from 'lucide-react';
+import { Mail, Phone, MapPin, Github, Linkedin, Globe, Send } from 'lucide-react';
 import { profile } from '../data/portfolioData';
 import usePageMeta from '../components/usePageMeta';
 
@@ -55,6 +55,7 @@ export default function Contact() {
           <span><MapPin size={18} /> {profile.location}</span>
           <a href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin size={18} /> LinkedIn</a>
           <a href={profile.github} target="_blank" rel="noreferrer"><Github size={18} /> GitHub</a>
+          <a href={profile.website} target="_blank" rel="noreferrer"><Globe size={18} /> Portfolio Website</a>
         </div>
         <form className="card" onSubmit={submit} noValidate>
           {field('name', 'Full Name')}

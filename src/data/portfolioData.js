@@ -8,6 +8,7 @@ export const profile = {
   phone: '+91 9511140928',
   linkedin: 'https://www.linkedin.com/in/ayushsinghcoder',
   github: 'https://github.com/ayushsinghcoder11',
+  website: 'https://my-portfolio-one-gilt-ttfd260nsb.vercel.app/',
   company: 'Softpro India Computer Technologies (P) Ltd.',
   companyLocation: 'Lucknow, Uttar Pradesh',
   intro: 'I build practical, responsive, and user-friendly web applications using Java, Spring Boot, REST APIs, MySQL, and modern frontend technologies. Passionate about software development, problem-solving, and continuous learning.',
@@ -56,6 +57,11 @@ export const projects = [
     tech: ['Python', 'Django', 'OpenCV', 'NumPy', 'MySQL'],
     desc: 'Built a webcam-based attendance management application using OpenCV for real-time face detection and recognition.',
     contributions: ['Developed webcam-based face detection and recognition functionality.', 'Integrated MySQL for student record management.', 'Used NumPy for numerical processing.'] },
+  { id: 'developer-portfolio', title: 'Developer Portfolio', category: 'Frontend Web Application', icon: 'globe',
+    tech: ['React.js', 'React Router', 'Vite', 'CSS3', 'Responsive Design'],
+    demo: 'https://my-portfolio-one-gilt-ttfd260nsb.vercel.app/',
+    desc: 'Personal developer portfolio built with React and Vite to showcase my projects, technical skills, experience, and resume.',
+    contributions: ['Built a multi-page SPA using React Router with dark and light theme support.', 'Designed responsive equal-height grid layouts, category skill filters, and project detail modals.', 'Configured production deployment on Vercel with downloadable resume support.'] },
 ];
 
 export const experience = [

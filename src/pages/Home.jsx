@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Github, Linkedin, Mail, ArrowRight, Download } from 'lucide-react';
+import { Github, Linkedin, Mail, Globe, ArrowRight, Download } from 'lucide-react';
 import { profile, projects, skills, experience } from '../data/portfolioData';
 import ProjectCard from '../components/ProjectCard';
 import SkillCard from '../components/SkillCard';
@@ -27,6 +27,7 @@ export default function Home() {
           <div className="socials">
             <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={18} /></a>
             <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={18} /></a>
+            <a href={profile.website} target="_blank" rel="noreferrer" aria-label="Portfolio Website"><Globe size={18} /></a>
             <a href={'mailto:' + profile.email} aria-label="Email"><Mail size={18} /></a>
           </div>
         </div>
@@ -38,7 +39,7 @@ export default function Home() {
 
       <section className="container section">
         <Reveal><h2 className="sec-title">Featured Projects</h2></Reveal>
-        <div className="grid g3">
+        <div className="grid g2">
           {projects.map((p) => <Reveal key={p.id}><ProjectCard project={p} brief to="/projects" /></Reveal>)}
         </div>
       </section>
