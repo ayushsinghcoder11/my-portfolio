@@ -47,6 +47,7 @@ export const skills = [
 export const projects = [
   { id: 'tech-bazaar', title: 'Tech Bazaar', category: 'E-commerce Web Application', icon: 'cart',
     tech: ['HTML', 'CSS', 'JavaScript', 'Bootstrap', 'Java', 'Spring Boot'],
+    demo: 'https://techbazaar-d3dn.onrender.com',
     desc: 'Tech Bazaar is a responsive e-commerce web application developed as part of my apprenticeship project.',
     contributions: ['Contributed to the development of a responsive e-commerce application.', 'Worked on product listing modules.', 'Contributed to user management functionality.', 'Implemented assigned backend API modules.', 'Participated in application integration.'] },
   { id: 'online-test-platform', title: 'Online Test & Free Internship Platform', category: 'Full Stack Web Application', icon: 'exam',
